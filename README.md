@@ -20,7 +20,7 @@ I'm particularly interested in what happens when systems are under pressure: res
 
 ## Featured experiment — PROJECT ZERO
 
-<a href="https://github.com/Abdul-Samii/project-zero"><img src="assets/project-zero.webp" width="100%" alt="PROJECT ZERO: reserving one of four database connections improved read completion from 0.71% to 99.3% during a booking spike"></a>
+<a href="https://github.com/Abdul-Samii/project-zero">1 vCPU, 1 GiB RAM, no scaling out. Here's what actually helped</a>
 
 **Scaling intelligence, not infrastructure.**
 
