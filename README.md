@@ -7,14 +7,25 @@ I’m finishing my master’s in Computer Science for Networks at Télécom SudP
 
 ## Experience
 
-**Crossnode · DevOps & Cloud Engineer**  
-I used Terraform to set up compute, storage and access controls across two AWS environments. I also helped developers troubleshoot Jenkins deployments.
+**Crossnode** · DevOps & Cloud Engineer (Contract)  
+*Jul 2025 – Jul 2026 · Tallinn, Estonia (Remote)*  
+I used Terraform to set up compute, storage and access controls across two AWS environments and helped developers troubleshoot Jenkins deployments.
 
-**Devsinc · Software Engineer**  
-I worked on backend services, automated Kubernetes deployments and built Grafana dashboards so the team could track availability and performance across 500+ services.
+**Upwork** · Freelance Cloud & DevOps Engineer (Top Rated Plus)  
+*May 2024 – Dec 2025 · Remote*  
+I helped 10+ clients build and deploy software, including a government licensing platform built with Go and hosted on AWS.
 
-**Freelance · Top Rated Plus on Upwork**  
-I helped 10+ clients build and deploy software, including a government licensing platform in Go and a quiz platform in Python.
+**JuiceMind** · DevOps Engineer  
+*Aug 2024 – Apr 2025 · United States (Remote)*  
+I managed AWS infrastructure for a quiz platform and integrated the OpenAI API into its Python backend to automate grading.
+
+**Devsinc** · Software Engineer  
+*Aug 2023 – May 2024 · Islamabad, Pakistan*  
+I automated Kubernetes deployments with Jenkins and built Grafana dashboards to track performance and availability across 500+ services.
+
+**Devsinc** · Associate Software Engineer  
+*Aug 2022 – Aug 2023 · Islamabad, Pakistan*  
+I diagnosed connectivity issues between backend services and replaced manual credential handling with AWS IAM roles and Secrets Manager.
 
 ## Selected work
 
@@ -23,6 +34,9 @@ I wanted to see whether people could still browse tickets while everyone else wa
 
 **[Live quiz](https://dev.to/sami-abd/designing-a-live-quiz-for-5000-concurrent-websocket-connections-52nd) · 5,000 WebSocket connections**  
 I simulated 100 classrooms answering at once. The server could tell a student “Submitted” before the database committed the answer. I wrote about how I’d fix that and handle retries after a disconnect.
+
+**[CloudLeak](https://github.com/Abdul-Samii/cloudleak) · Read-only AWS cost scanner**  
+I’m building a CLI that flags unattached EBS volumes and unassociated Elastic IP addresses. It estimates how much they could cost each month and shows why each resource was flagged, so you can review it before deciding what to keep.
 
 ## Writing
 
